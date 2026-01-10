@@ -1,4 +1,4 @@
-local Games = loadstring(game:HttpGet("#"))()
+local Games = loadstring(game:HttpGet("https://raw.githubusercontent.com/KitaSC/kitahub/refs/heads/main/GameList.lua"))()
 
 local URL = Games[game.GameId]
 
